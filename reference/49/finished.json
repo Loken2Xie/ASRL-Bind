@@ -1,0 +1,6 @@
+{
+  "epochs": 14,
+  "best_epoch": 6,
+  "val_AP": 0.5115430777148137,
+  "reason": "early_stop"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "asrl-v1-esm2-1.zip",
+    "bytes": 1937793030,
+    "sha256": "66b7573132e9c7abe3794812f2feadd290e5fff0ae92ea1f29a34a62a52c44c9",
+    "entries": 1051
+  },
+  {
+    "file": "asrl-v1-esm2-2.zip",
+    "bytes": 1938782150,
+    "sha256": "ccac477773865c489e8f789c0a8d9a8715a866663644bb146a4009d4d199c32f",
+    "entries": 1063
+  },
+  {
+    "file": "asrl-v1-esm2-3.zip",
+    "bytes": 1938170198,
+    "sha256": "acd3288c70ce3ee89c646d827bba7cc385d9cd98cdae0ef7364d8e0f43571742",
+    "entries": 1068
+  },
+  {
+    "file": "asrl-v1-structures-graphs-splits.zip",
+    "bytes": 625577935,
+    "sha256": "49328d01b678c9fabf83406ebc7cfaa0f42d73e57b8ede246dd8481ab07894cd",
+    "entries": 9550
+  }
+]
